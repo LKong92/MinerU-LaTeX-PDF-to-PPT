@@ -1,0 +1,4 @@
+interface:
+  display_name: "MinerU LaTeX to PPT"
+  short_description: "Convert MinerU LaTeX ZIP exports into hybrid editable PPTX decks"
+  default_prompt: "Use $mineru-latex-pdf-to-ppt to convert a MinerU_latex_*.zip export into an editable 16:9 PPTX deck with formula/image crops preserved."
