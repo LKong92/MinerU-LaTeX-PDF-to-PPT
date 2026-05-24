@@ -20,7 +20,6 @@ The converter creates a hybrid `.pptx` deck:
 - formulas, math-heavy lines, uncertain OCR, charts, and figures become faithful image crops
 - source images are inserted with aspect ratio preserved
 - slides are rebuilt as 16:9 widescreen decks
-- repeated side copyright text and footer/page-number blocks are removed
 - raw LaTeX commands such as `\frac`, `\mathrm`, and `\begin{array}` are kept out of editable text boxes when MinerU coordinate data is available
 
 This is intentionally not a pure LaTeX renderer. For slide decks, visual correctness of formulas is usually more important than making every formula glyph editable.
@@ -190,4 +189,3 @@ cp -R . ~/.codex/skills/mineru-latex-pdf-to-ppt
 - Formula-heavy blocks are intentionally rendered as image crops, not editable PPT equations.
 - Visual QA is still recommended for slides with dense formulas or large charts.
 - Default style: 16:9 deck, bright blue centered titles, Arial body text.
-

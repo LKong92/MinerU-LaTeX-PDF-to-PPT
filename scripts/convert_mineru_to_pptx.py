@@ -494,9 +494,6 @@ def main() -> None:
             if not bbox:
                 continue
             typ = item.get("type")
-            if typ in ("aside_text", "footer", "page_number"):
-                continue
-
             if id(item) in title_ids:
                 add_title(slide, item.get("text", ""), bbox)
                 continue

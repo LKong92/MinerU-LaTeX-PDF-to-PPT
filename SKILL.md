@@ -47,8 +47,6 @@ Use these defaults unless the user says otherwise:
 - vertical spacing: collect each slide's non-title atoms first, then run a forward/backward layout pass so atoms can move down or back up as a group
 - pictures/formula crops may be scaled only proportionally; allow shrinkage or enlargement up to 1.5x when the page-level layout score supports it
 - bounds: never move any body/formula/image block outside the slide bottom; if no vertical room remains, clamp the block inside the slide rather than pushing it off-screen
-- remove side copyright text such as `R. Gross, A. Marx...`
-- remove footer/page-number blocks such as `Chap. 1 - 11`
 - do not add decorative or background rectangles
 
 ## Layout Strategy
